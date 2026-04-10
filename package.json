@@ -1,0 +1,8 @@
+{
+  "name": "blockyfish",
+  "productName": "Blockyfish",
+  "version": "4.4.0",
+  "main": "dist/chunk-1.js",
+  "description": "A client for Deeeep.io with QoL features",
+  "license": "WTFPL"
+}

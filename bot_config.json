@@ -1,0 +1,52 @@
+{
+  "squadId": "wa1592",
+  "region": "wa1592",
+  "name": "bt hihi [Ꭺꝓꞓх]",
+  "nameMode": "fixed",
+  "nameFile": "irl_names.txt",
+  "tank": "Auto4",
+  "keys": [],
+  "tankMode": "single",
+  "multiTankConfig": [
+    {
+      "count": 5,
+      "tank": "Mingler",
+      "keys": []
+    },
+    {
+      "count": 5,
+      "tank": "Crackshot",
+      "keys": []
+    },
+    {
+      "count": 5,
+      "tank": "Leviathan",
+      "keys": []
+    },
+    {
+      "count": 5,
+      "tank": "Automingler",
+      "keys": []
+    }
+  ],
+  "autoFire": true,
+  "autoRespawn": true,
+  "target": "mouse",
+  "aim": "movement",
+  "chatSpam": "",
+  "stats": [
+    0,
+    0,
+    5,
+    9,
+    9,
+    9,
+    9,
+    1,
+    0,
+    0
+  ],
+  "launchDelay": 20,
+  "reconnectAttempts": 3,
+  "reconnectDelay": 20000
+}
